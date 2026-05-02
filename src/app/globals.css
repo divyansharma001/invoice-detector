@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body { height: 100%; }
+body {
+  background: #fafaf9;
+  color: #0c0a09;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+.field-warn input,
+.field-warn textarea {
+  background-color: #fef3c7;
+  border-color: #f59e0b;
+}
