@@ -1,6 +1,6 @@
 # Invoice Automator
 
-Upload a PDF invoice → AI extracts the fields (Groq Llama 3.3 70B) → review & edit in a side-by-side form → submit → see it on the dashboard.
+Upload a PDF invoice → AI extracts the data (Groq Llama 3.3 70B) → review & edit → submit → view it on your dashboard.
 
 ## Stack
 
